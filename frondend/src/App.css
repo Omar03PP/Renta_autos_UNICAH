@@ -1,0 +1,308 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background: #f4f6fb;
+  color: #1a1a2e;
+  min-height: 100vh;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app {
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 28px 48px;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(135deg, #002080 0%, #001560 100%);
+  color: white;
+  padding: 28px 40px;
+  border-radius: 20px;
+  margin-bottom: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  box-shadow: 0 8px 32px rgba(0,32,128,0.25);
+  border-bottom: 4px solid #FDB913;
+}
+
+header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  color: #ffffff;
+}
+
+header h1 span {
+  color: #FDB913;
+}
+
+header p {
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.55);
+  margin-top: 4px;
+}
+
+/* NAV */
+nav { display: flex; gap: 10px; flex-wrap: wrap; }
+
+nav button {
+  padding: 10px 24px;
+  border: 1px solid rgba(255,255,255,0.25);
+  background: rgba(255,255,255,0.07);
+  color: rgba(255,255,255,0.85);
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 500;
+  transition: all 0.25s;
+}
+
+nav button:hover {
+  background: rgba(253,185,19,0.15);
+  color: #FDB913;
+  border-color: #FDB913;
+}
+
+nav button.active {
+  background: #FDB913;
+  color: #002080;
+  border-color: #FDB913;
+  font-weight: 700;
+  box-shadow: 0 4px 15px rgba(253,185,19,0.35);
+}
+
+/* FORM CARD */
+.form-card {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 560px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 0 4px 24px rgba(0,32,128,0.1);
+  border: 1px solid rgba(0,32,128,0.08);
+  border-top: 4px solid #002080;
+}
+
+.form-card h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #002080;
+  margin-bottom: 4px;
+}
+
+.form-card p.subtitle {
+  font-size: 0.88rem;
+  color: #94a3b8;
+  margin-top: -8px;
+  margin-bottom: 4px;
+}
+
+.form-card input,
+.form-card select {
+  padding: 13px 18px;
+  border: 1px solid #dce3f0;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-family: 'Outfit', sans-serif;
+  width: 100%;
+  background: #f8faff;
+  color: #1a1a2e;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+.form-card input::placeholder { color: #aab4cc; }
+
+.form-card input:focus,
+.form-card select:focus {
+  outline: none;
+  border-color: #002080;
+  box-shadow: 0 0 0 3px rgba(0,32,128,0.1);
+}
+
+.form-card label {
+  font-size: 0.82rem;
+  color: #64748b;
+  font-weight: 600;
+  margin-bottom: -8px;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+}
+
+.form-card button {
+  padding: 14px;
+  background: #002080;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 600;
+  margin-top: 6px;
+  transition: all 0.25s;
+  box-shadow: 0 4px 15px rgba(0,32,128,0.25);
+}
+
+.form-card button:hover {
+  background: #FDB913;
+  color: #002080;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(253,185,19,0.35);
+}
+
+.form-card button:active { transform: translateY(0); }
+
+.msg {
+  font-size: 0.9rem;
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+.msg.success {
+  background: rgba(34,197,94,0.08);
+  color: #16a34a;
+  border: 1px solid rgba(34,197,94,0.2);
+}
+
+.msg.error {
+  background: rgba(239,68,68,0.08);
+  color: #dc2626;
+  border: 1px solid rgba(239,68,68,0.2);
+}
+
+/* CATALOG */
+.catalog-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.catalog-header h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #002080;
+}
+
+.catalog-header span {
+  font-size: 0.88rem;
+  color: #94a3b8;
+  margin-left: 10px;
+}
+
+.catalog-header button {
+  padding: 10px 22px;
+  background: #002080;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 500;
+  transition: all 0.2s;
+  box-shadow: 0 4px 12px rgba(0,32,128,0.2);
+}
+
+.catalog-header button:hover {
+  background: #FDB913;
+  color: #002080;
+  box-shadow: 0 4px 12px rgba(253,185,19,0.3);
+}
+
+.catalog {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 20px;
+}
+
+@media (min-width: 1300px) { .catalog { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 960px) and (max-width: 1299px) { .catalog { grid-template-columns: repeat(3, 1fr); } }
+
+/* CARD */
+.card {
+  background: #ffffff;
+  padding: 26px;
+  border-radius: 16px;
+  box-shadow: 0 2px 16px rgba(0,32,128,0.08);
+  border: 1px solid rgba(0,32,128,0.07);
+  border-top: 4px solid #dce3f0;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0,32,128,0.15);
+}
+
+.card.available { border-top-color: #22c55e; }
+.card.rented { border-top-color: #ef4444; opacity: 0.65; }
+
+.card h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+  color: #002080;
+}
+
+.card p {
+  font-size: 0.88rem;
+  color: #64748b;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 16px;
+  padding: 5px 14px;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.badge.green {
+  background: rgba(34,197,94,0.1);
+  color: #16a34a;
+  border: 1px solid rgba(34,197,94,0.25);
+}
+
+.badge.red {
+  background: rgba(239,68,68,0.1);
+  color: #dc2626;
+  border: 1px solid rgba(239,68,68,0.2);
+}
+
+/* EMPTY STATE */
+.empty {
+  text-align: center;
+  padding: 80px 20px;
+  color: #94a3b8;
+}
+
+.empty p {
+  font-size: 1.1rem;
+  margin-top: 12px;
+}
